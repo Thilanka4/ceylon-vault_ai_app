@@ -1,0 +1,27 @@
+# Secrets - never commit real credentials
+backend/.env
+
+# Node
+backend/node_modules/
+backend/reports/
+
+# Flutter / Dart
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/build/
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/app/build/
+mobile/android/build/
+mobile/ios/Flutter/.last_build_id
+
+# IDE
+**/.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
